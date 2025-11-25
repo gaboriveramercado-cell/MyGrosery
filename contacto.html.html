@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <tilte>Formulario de contacto</title>
+
+    <style>
+     body{
+         font-family: Arial, sans-serif;
+         margin: 0;
+         padding: 0;
+         text-align: center;
+     }
+     
+     
+     header{
+         background-color: #48A9EA;
+         color: white;
+         padding: 15px;
+     }
+
+     nav{
+         display: flex;
+         justify-content: center;
+         background-color: #467BAA;
+         padding: 10px;
+     }
+   
+     nav a{
+         color:white;
+         text-decoration: none;
+         margin:0 15px;
+     }
+
+     .container{
+         padding:20px;
+     }
+     
+     img{
+         max-width: 100%;
+         height: auto;
+     }
+  
+    form-container{
+           padding:30px;
+           margin-top:30px;
+           border-radius:8px;
+           width:90%;
+           max-width: 400px;
+     }
+         
+       
+
+@media (orientation: landscape) {
+  body {
+      background-color: white;
+      color: black;
+ }
+}
+
+@media (orientation: landscape) {
+  header{
+      background-color: #61c0dc;
+      color: white;
+       }
+}
+
+@media (orientation: landscape) {
+  nav{
+      background-color: #2a97b7;
+      color: yellow;
+       }
+}
+.formulario h2 {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+/* Formulario */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Campos de entrada */
+input, textarea {
+  width: 100%;
+  max-width: 450px;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #999;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+/* Bot�n */
+button {
+  width: 100%;
+  max-width: 450px;
+  padding: 12px;
+  background-color: #1976d2;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+     </style>
+</head>
+ <body>
+   <header>
+     <h1>Contacto</h1>
+   </header>
+   <nav>
+
+    <a href="index.html">Volver a la pagina principal</a>
+
+  </nav>
+    <div class="container">
+
+   <h3>¿Quejas ¿sugerencias? ¿alabanzas?</h3>
+   <h2>Envianos un mensaje</h2>
+   <form>
+       <input type="text" placeholder="Nombre" required></textarea> 
+   </form>
+   <form>
+     <input type="email" placeholder="Correo electronico" required>
+   </form>
+   <form>
+     <textarea placeholder="Mensaje" rows="5" required></textarea>
+   </form>
+   <button type="submit">Enviar</button>
+   </div>
+
+   <p>Recibiras un correco electronico en poco tiempo, revisa tu bandeja de entrada o tu spam</p>
+ </body>
+</html>
